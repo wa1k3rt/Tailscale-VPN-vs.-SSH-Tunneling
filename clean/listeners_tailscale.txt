@@ -1,0 +1,21 @@
+Netid State  Recv-Q Send-Q                          Local Address:Port  Peer Address:Port
+udp   UNCONN 0      0                                   127.0.0.1:323        0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:41641      0.0.0.0:*   
+udp   UNCONN 0      0                                     0.0.0.0:5353       0.0.0.0:*   
+udp   UNCONN 0      0                                  127.0.0.54:53         0.0.0.0:*   
+udp   UNCONN 0      0                               127.0.0.53%lo:53         0.0.0.0:*   
+udp   UNCONN 0      0                                       [::1]:323           [::]:*   
+udp   UNCONN 0      0           [fe80::be24:11ff:feb2:e646]%ens18:546           [::]:*   
+udp   UNCONN 0      0                                        [::]:41641         [::]:*   
+udp   UNCONN 0      0                                        [::]:5353          [::]:*   
+tcp   LISTEN 0      4096                  100.79.30.88%tailscale0:62966      0.0.0.0:*   
+tcp   LISTEN 0      4096                                  0.0.0.0:22         0.0.0.0:*   
+tcp   LISTEN 0      4096                             100.79.30.88:5201       0.0.0.0:*   
+tcp   LISTEN 0      4096                            127.0.0.53%lo:53         0.0.0.0:*   
+tcp   LISTEN 0      4096                                127.0.0.1:631        0.0.0.0:*   
+tcp   LISTEN 0      5                                100.79.30.88:7000       0.0.0.0:*   
+tcp   LISTEN 0      4096                               127.0.0.54:53         0.0.0.0:*   
+tcp   LISTEN 0      4096                                     [::]:22            [::]:*   
+tcp   LISTEN 0      4096                                        *:45876            *:*   
+tcp   LISTEN 0      4096                                    [::1]:631           [::]:*   
+tcp   LISTEN 0      4096   [fd7a:115c:a1e0::d830:1e59]%tailscale0:59917         [::]:*   

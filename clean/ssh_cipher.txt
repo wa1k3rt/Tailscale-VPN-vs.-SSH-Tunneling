@@ -1,0 +1,2 @@
+debug1: kex: algorithm: sntrup761x25519-sha512
+debug1: kex: server->client cipher: chacha20-poly1305@openssh.com MAC: <implicit> compression: none
