@@ -29,6 +29,7 @@ and Security in Private Environments" (CAP5150, UCF, Fall 2026).
 | `clean/session.txt`, `ssh_cipher.txt` | Versions, routes, Tailscale path type, negotiated SSH cipher |
 | `clean/listeners_*.txt` | Server listening sockets with no test servers and for each arm |
 | `clean/baseline_mpstat.txt` | Idle server CPU baseline |
+| `clean/full_run.log` | Run progress log showing all 10 rounds and the rotated order |
 | `clean/testbed-public.tar.gz` | All raw per-run files (iperf3 JSON, mpstat, RTT JSON) |
 | **Experiment 2: degraded path (`degraded/`)** | 5 rounds per arm, +10 ms delay and 0.5% loss on each virtual link |
 | `degraded/summary.csv`, `table.tex`, `results.png/pdf`, `session.txt` | Same outputs as Experiment 1 |
